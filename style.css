@@ -1,0 +1,626 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    font-family: 'Castoro Titling', cursive;
+
+}
+
+.header{
+min-height:100vh;
+width: 100%;
+background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),
+url(Pizazs.jpg);
+background-position: center;
+background-size: cover;
+position: relative;
+}
+nav{
+    display:flex;
+    padding:2% 6%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav img {
+    
+    width: 150px;
+}
+.nav-links{
+    flex: 1;
+    text-align: right;
+
+
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+.nav-links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+.nav-links ul li::after{
+
+        content: '';
+        width: 0%;
+        height: 2px;
+        background: #4057E2;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+.text-box{
+    width: 90%;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+
+}
+.text-box h1{
+
+font-family: 'Poltawski Nowy', serif;
+    font-size: 40px;
+
+}
+.text-box p{
+    font-family: 'Zeyada', cursive;
+    margin: 10px 20 40px;
+    font-size: 30px;
+    color: #fff;
+}
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 30px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+    
+}
+.hero-btn:hover{
+    border: 1px solid #4057E2;
+    background: #4057E2;
+    transition: 1s;
+}
+
+nav .fa{
+    display: none;
+}
+
+@media(max-width: 640px){
+    .text-box h1{
+        font-size: 30px;
+    }
+    .text-box p{
+        font-size: 40px;
+    }
+    .hero-btn{
+        font-size: 60px;
+    }
+    .nav-links ul li{
+        display: block;
+    }
+    .nav-links{
+        position: absolute;
+        background: #f44336;
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: -200px;
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+
+    }
+    nav .fa{
+        display: block;
+        color: #fff;
+        margin: 10px;
+        font-size: 22px;
+        cursor: pointer;
+    }
+    .nav-links ul{
+        padding: 30px;
+
+    }
+
+}
+
+/*------ promo ------*/
+
+.promo{
+
+
+
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+    min-height:100vh;
+width: 100%;
+background-image: linear-gradient(rgba(243, 234, 223, 0.8),rgba(243, 234, 223, 0.8));
+background-position: center;
+background-size: cover;
+position: relative;
+
+}
+h1{
+    font-size: 36px;
+    font-weight: 900;
+}
+P{
+    color: #777;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+
+}
+.rows{
+    margin-right: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+
+}
+.food-row{
+    flex-basis: 31%;
+    background: #a6d8d8;
+    border-radius: 15px;
+    margin-bottom: 5%;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    transition: 0.5s;
+    
+}
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+
+}
+.food-row:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.2);
+}
+@media(max-width: 700px){
+    .row{
+        flex-direction: column;
+    }
+}
+
+
+
+/*------------food--------*/
+
+.campus{
+    width:100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 0px;
+    min-height:100vh;
+    width: 100%;
+background-image: linear-gradient(rgba(243, 234, 223, 0.8),rgba(243, 234, 223, 0.8));
+background-position: center;
+background-size: cover;
+position: relative;
+    
+    
+    
+}
+.campus-col{
+    margin-top: 0%;
+    margin-left: 5%;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: absolute;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.campus-col img{
+    width: 100%;
+    display: block;
+}
+.layer{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition:0.5s;
+}
+
+.campus-col:hover{
+    box-shadow: 0 0 50px 10px rgba(73, 96, 224, 0.473);
+}
+.layer:hover{
+   
+    background: rgba(4,9,30,0.7);
+     
+}
+
+
+.promo-col{
+    margin-top: 0%;
+    margin-left: 37%;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: absolute;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.promo-col img{
+    width: 100%;
+    display: block;
+}
+.layers{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition:0.5s;
+}
+.promo-col:hover{
+    box-shadow: 0 0 50px 10px rgba(73, 96, 224, 0.473);
+}
+.layers:hover{
+   
+    background: rgba(4,9,30,0.7);
+     
+}
+.promos-col{
+    margin-top: 0%;
+    margin-left: 69%;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: absolute;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.promos-col img{
+    width: 100%;
+    display: block;
+}
+.layerss{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition:0.5s;
+}
+.promos-col:hover{
+    box-shadow: 0 0 50px 10px rgba(73, 96, 224, 0.473);
+}
+.layerss:hover{
+   
+    background: rgba(4,9,30,0.7);
+     
+}
+.soon-col{
+    margin-top: 26.5%;
+    margin-left: 20%;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: absolute;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.soon-col img{
+    width: 100%;
+    display: block;
+}
+.layersss{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition:0.5s;
+}
+.soon-col:hover{
+    box-shadow: 0 0 50px 10px rgba(73, 96, 224, 0.473);
+}
+.layersss:hover{
+   
+    background: rgba(4,9,30,0.7);
+     
+}
+.soons-col{
+    margin-top: 26.5%;
+    margin-left: 55%;
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: absolute;
+    overflow: hidden;
+    transition: 0.5s;
+
+}
+.soons-col img{
+    width: 100%;
+    display: block;
+}
+.layerssss{
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition:0.5s;
+}
+.soons-col:hover{
+    box-shadow: 0 0 50px 10px rgba(73, 96, 224, 0.473);
+}
+.layerssss:hover{
+   
+    background: rgba(4,9,30,0.7);
+     
+}
+.layer h3{
+    width: 100%;
+    font-weight: 500;
+    color: #fff;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.layer:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+.layers h3{
+    width: 100%;
+    font-weight: 500;
+    color: #fff;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.layers:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+.layerss h3{
+    width: 100%;
+    font-weight: 500;
+    color: #fff;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.layerss:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+.layersss h3{
+    width: 100%;
+    font-weight: 500;
+    color: #fff;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.layersss:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+.layerssss h3{
+    width: 100%;
+    font-weight: 500;
+    color: #fff;
+    font-size: 26px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.layerssss:hover h3{
+    bottom: 49%;
+    opacity: 1;
+}
+
+.femenu{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 10px;
+    min-height:100vh;
+    width: 100%;
+background-image: linear-gradient(rgba(243, 234, 223, 0.8),rgba(243, 234, 223, 0.8));
+background-position: center;
+background-size: cover;
+position: relative;
+    
+}
+.femenu h3{
+    
+    
+    text-align: center;
+    font-weight: 600;
+    margin-top: 0;
+
+
+}
+.col-3{
+    scale: 80%;
+    margin-top: -3%;
+    margin-left: 64%;
+    flex-basis: 30%;
+    min-width: 250px;
+    margin-bottom: 0px; 
+    transition: transform 0.5s;
+}
+
+.col-2{
+    scale: 80%;
+    margin-top: -49.5%;
+    margin-left: -65%;
+    flex-basis: 30%;
+    min-width: 250px;
+    margin-bottom: 0px; 
+    transition: transform 0.5s;
+}
+.col-1{
+    scale: 80%;
+    margin-top: -41%;
+    margin-left: 0.5%;
+    flex-basis: 25%;
+    min-width: 250px;
+    margin-bottom: 0px;
+    transition: transform 0.5s;
+}
+.small-container{
+
+    margin: none;
+
+}
+.title{
+    margin-top: 100px;
+    text-align: center;
+    margin: 0 auto 0px;
+    position: relative;
+    line-height: 30px;
+    
+}
+.title::after{
+    content: '';
+    background: #3786e0;
+    width: 200px;
+    height:3px;
+    border-radius: 5px;
+
+    position: absolute;
+    bottom:0%;
+    left:50%;
+    transform: translateX(-50%); 
+    
+}
+h4{
+    font-size: 25px;
+    color: #555;
+    font-weight: normal;
+}
+.col-3 p{
+    font-size: 15px;    
+}
+.col-2 p{
+    font-size: 15px;
+}
+.col-1 p{
+    font-size: 15px;
+}
+.rating .fa{
+    color: #3786e0;
+}
+.col-3:hover{
+    transform: translateY(-20px);
+}
+.col-2:hover{
+    transform: translateY(-20px);
+}
+.col-1:hover{
+    transform: translateY(-20px);
+}
+/*============paa=========*/
+.footer{
+    background-image: linear-gradient(rgba(243, 234, 223, 0.8),rgba(243, 234, 223, 0.8));
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
+.footer-h4{
+    margin-bottom:25px;
+    margin-top:20px;
+    font-weight: 600;
+}
+.icons .fa{
+    color: #f44336;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+
+}
+.fa-copyright{
+    color:#2d2d2c;
+}
+
+
+/*----------------------custom scrollbar-----------------*/
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background: rgba(157, 214, 236, 0.8);
+}
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#2d2d2c,#555 );
+    border-radius: 20px;
+}
+
+
+
+
+
+
